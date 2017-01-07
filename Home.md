@@ -1,4 +1,4 @@
-# # Overall Design
+# Overall Design
 
 ** Call Flow Steps
 
