@@ -1,6 +1,6 @@
 # Overall Design:
 
-## Call Flow Steps
+** Call Flow Steps
 
 • First user will do the configuration using curl or REST API like
 
@@ -40,6 +40,6 @@ Note: Currently we are reusing MPLS ether_type and label for our implementation.
 
 • Similarly once Egress router receives message, and it will check for the ether_type and based on the label    lookup, it will forward the packet to the receptive out_port.
 
-## Call Flow Diagram 
+** Call Flow Diagram 
 
 [[https://cloud.githubusercontent.com/assets/18468187/21739508/a00f047a-d46a-11e6-87a1-3a8f27340cc5.png]]
