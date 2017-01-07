@@ -1,10 +1,10 @@
-# Overall Design:
+# # Overall Design
 
 ** Call Flow Steps
 
 • First user will do the configuration using curl or REST API like
 
-<curl -X POST -d ‘{ "prefix":"10.0.1.0/24", "port":"1", “router_type”: ”LFR” }’ http://localhost:8080/router/0000000000000001>
+curl -X POST -d ‘{ "prefix":"10.0.1.0/24", "port":"1", “router_type”: ”LFR” }’ http://localhost:8080/router/0000000000000001
 
 The curl command will send this data to the SimTP application over the WebSocket.
 
