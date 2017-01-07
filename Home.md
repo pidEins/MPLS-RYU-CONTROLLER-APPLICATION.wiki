@@ -163,4 +163,4 @@ b.  if “message_type == MPLS” && “router_type == LER” then action list w
 
 c. if “message_type == ARP” then data field will be “mac_add” of gateway and action list will be {arp_reply}
 
-![](C:\Users\jsing\OneDrive\Pictures\Image1)
+![](file:///C:/Users/jsing/OneDrive/Pictures/Image1.png)
