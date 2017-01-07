@@ -1,4 +1,4 @@
-[[![image1](https://cloud.githubusercontent.com/assets/18468187/21739508/a00f047a-d46a-11e6-87a1-3a8f27340cc5.png)]]# Overall Design:
+# Overall Design:
 
 ## Call Flow Steps
 
@@ -42,4 +42,4 @@ Note: Currently we are reusing MPLS ether_type and label for our implementation.
 
 ## Call Flow Diagram 
 
-![image1](https://cloud.githubusercontent.com/assets/18468187/21739508/a00f047a-d46a-11e6-87a1-3a8f27340cc5.png)
+[[https://cloud.githubusercontent.com/assets/18468187/21739508/a00f047a-d46a-11e6-87a1-3a8f27340cc5.png]]
